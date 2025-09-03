@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= title %></title>
+</head>
+<body>
+  <h1><%= message %></h1>
+  <p>Today’s date: <%= new Date().toDateString() %></p>
+
+  <!-- Loop Example -->
+  <ul>
+    <% ['Apple', 'Banana', 'Mango'].forEach(fruit => { %>
+      <li><%= fruit %></li>
+    <% }) %>
+  </ul>
+</body>
+</html>
